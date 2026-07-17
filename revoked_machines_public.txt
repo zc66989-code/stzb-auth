@@ -1,0 +1,5 @@
+﻿# stzbHelper 云端黑名单
+# 每行一个授权指纹；客户版只读取，不需要也不应该修改这个文件。
+# 在主控端取消授权后，把生成的 STZB-REVOKE-... 指纹追加到这里即可。
+# 示例：
+# STZB-REVOKE-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
